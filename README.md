@@ -1,24 +1,27 @@
-# Coin Rush — Android
+# Super Mario Jump — Android
 
-A lightweight, portrait-mode 2D coin-catching game built with native Android Java.
+A portrait-mode Android platform-jumping game inspired by Doodle Jump, starring an original pixel-style red-capped hero.
 
 ## Gameplay
-- Touch the left half of the screen to move left; touch the right half to move right.
-- Catch falling coins. Each coin adds **1 point**.
-- Every 10 coins advances the level and increases coin fall speed.
-- Use the **EXIT** control in the top-right corner to leave the game.
-
-The scenery and the original pixel-style hero are drawn directly in code; no third-party game assets are required.
+- The hero jumps automatically whenever he lands on a platform.
+- Touch and hold the left or right half of the screen to steer.
+- Land on platforms and avoid falling below the screen.
+- Some platforms move horizontally.
+- Collect floating coins for bonus points.
+- The camera follows the hero upward; score and best score are shown.
+- Tap after Game Over to restart.
 
 ## Build
-Open this repository in Android Studio, or build with Gradle 8.9 and JDK 17:
+Open in Android Studio, or build with Gradle 8.9 and JDK 17:
 
 ```bash
 gradle assembleDebug
 ```
 
-APK output: `app/build/outputs/apk/debug/app-debug.apk`
+APK output: `app/build/outputs/apk/debug/app-debug.apk`.
+
+A GitHub Actions workflow builds the debug APK on each push to `main` and uploads it as an artifact named `SuperMario-Jump-debug-apk`.
 
 ## Version
-- Version: **1.0.0**
-- Version code: **1**
+- Version: **2.0.0**
+- Version code: **2**
